@@ -1,0 +1,3 @@
+%USERPROFILE%\source\cpp98helpers\Release\SPSCAudio.exe.lastcodeanalysissucceeded
+%USERPROFILE%\source\cpp98helpers\Release\NativeCodeAnalysis.read.1.tlog
+%USERPROFILE%\source\cpp98helpers\Release\SPSCAudio.exe
